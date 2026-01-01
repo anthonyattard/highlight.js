@@ -37,7 +37,7 @@
     "gear": "github:highlightjs/gear",
     "glob": "^7.1.4",
     "js-beautify": "^1.10.1",
-    "jsdom": "^15.1.1",
+    "jsdom": "^27.4.0",
     "lodash": "^4.17.15",
     "mocha": "^6.2.0",
     "should": "^13.2.3",
